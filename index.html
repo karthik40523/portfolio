@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deepika Patil - Software Development Engineer in Test (SDET) Portfolio</title>
+  <meta name="description" content="Premium professional portfolio of Deepika Patil, Software Development Engineer in Test (SDET). Highlighting QA testing, automation, Java, SQL, and Selenium.">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Navigation Drawer (Mobile) -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <div class="mobile-drawer" id="mobileDrawer">
+    <div class="mobile-drawer-header">
+      <span class="heading-md" style="color: var(--color-on-dark);">Menu</span>
+      <button class="hamburger-btn" id="closeDrawerBtn">
+        <svg viewBox="0 0 24 24" width="24" height="24">
+          <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z" fill="white"/>
+        </svg>
+      </button>
+    </div>
+    <ul class="mobile-drawer-links">
+      <li><a href="#about" id="mobileLinkAbout">About Deepika</a></li>
+      <li><a href="#journey" id="mobileLinkJourney">My Journey</a></li>
+      <li><a href="#tech-skills" id="mobileLinkTechSkills">Technical Skills</a></li>
+      <li><a href="#skills" id="mobileLinkSkills">Achievements</a></li>
+      <li><a href="#projects" id="mobileLinkProjects">Projects</a></li>
+      <li><a href="#contact" id="mobileLinkContact">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Primary Nav -->
+  <nav class="primary-nav" id="primaryNav">
+    <div class="primary-nav-left">
+      <!-- Custom Personal Logo -->
+      <a href="#" class="ps-logo" aria-label="Home" style="text-decoration: none; display: flex; align-items: center; gap: 8px;">
+        <svg viewBox="0 0 32 32" width="32" height="32" fill="none" stroke="var(--color-primary)" stroke-width="2.5">
+          <rect x="4" y="4" width="24" height="24" rx="6" />
+          <path d="M10 16h12M16 10v12" stroke-linecap="round" />
+        </svg>
+        <span style="color: var(--color-on-dark); font-weight: 700; font-family: var(--font-display); font-size: 20px; letter-spacing: 0.5px;">DP</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#journey">Journey</a></li>
+        <li><a href="#tech-skills">Skills</a></li>
+        <li><a href="#skills">Achievements</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="primary-nav-right">
+      <button class="hamburger-btn" id="hamburgerBtn" aria-label="Open Navigation Menu">
+        <svg viewBox="0 0 24 24" width="24" height="24">
+          <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z" fill="white"/>
+        </svg>
+      </button>
+      <!-- Locale Selector Icon -->
+      <svg class="nav-icon" viewBox="0 0 24 24" aria-label="Language Selector">
+        <path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zm6.93 6h-2.95c-.32-1.25-.78-2.45-1.38-3.56 1.84.42 3.42 1.63 4.33 3.56zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14C4.1 13.36 4 12.69 4 12s.1-1.36.26-2h3.38c-.08.66-.14 1.33-.14 2 0 .67.06 1.34.14 2H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56-1.84-.42-3.42-1.63-4.33-3.56zm2.95-8H5.08c.91-1.93 2.49-3.14 4.33-3.56-.6 1.11-1.06 2.31-1.38 3.56zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66c-.09-.66-.16-1.33-.16-2 0-.67.07-1.34.16-2h4.68c.09.66.16 1.33.16 2 0 .67-.07 1.34-.16 2zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95c-.9 1.93-2.49 3.14-4.33 3.56zM16.36 14c.08-.66.14-1.33.14-2 0-.67-.06-1.34-.14-2h3.38c.16.64.26 1.31.26 2s-.1 1.36-.26 2h-3.38z" />
+      </svg>
+      <!-- Avatar -->
+      <div class="avatar-circle" title="Deepika Patil">DP</div>
+    </div>
+  </nav>
+
+  <!-- Sub Nav -->
+  <div class="sub-nav" id="subNav">
+    <div class="sub-nav-container">
+      <span class="sub-nav-title">Deepika Patil <span style="font-weight: 300; font-size: 12px; margin-left: 8px;">SDET</span></span>
+      <ul class="sub-nav-links">
+        <li><a href="#about">Overview</a></li>
+        <li><a href="#tech-skills">Skills</a></li>
+        <li><a href="#skills">Achievements</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Connect</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Hero Chapter (Canvas Dark) -->
+  <section class="hero-band hero-band-dark" id="home">
+    <div class="floating-circle circle-1"></div>
+    <div class="floating-circle circle-2"></div>
+    <div class="container-width hero-grid">
+      <div class="hero-content">
+        <span class="badge-info" style="background-color: var(--color-marathon-yellow); color: var(--color-canvas-dark);">Console Launch Active</span>
+        <h1 class="display-xl">Deepika Patil</h1>
+        <div class="typing-container">
+          <p class="heading-xl typing-text dark-cursor" id="typingTarget" style="color: var(--color-marathon-yellow);"></p>
+        </div>
+        <p class="body-md" style="color: var(--color-body-dark); margin-top: var(--spacing-sm);">
+          Passionate Software Development Engineer in Test with strong foundations in Manual Testing, Automation Testing, Java, SQL, Selenium, and API Testing. Dedicated to delivering high-quality software through efficient testing strategies and continuous learning.
+        </p>
+        <div class="btn-group">
+          <!-- Download Resume triggers Resume Download -->
+          <a href="#" class="btn btn-commerce" id="downloadResumeBtn">Download Resume</a>
+          <a href="#contact" class="btn btn-secondary-dark">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-image-container">
+        <!-- SVG SDET/QA Art -->
+        <svg class="ps-sdet-graphic" viewBox="0 0 500 500">
+          <defs>
+            <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#0070d1"/>
+              <stop offset="100%" stop-color="#003468"/>
+            </linearGradient>
+            <linearGradient id="neonGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#deff20"/>
+              <stop offset="100%" stop-color="#a4c20e"/>
+            </linearGradient>
+            <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+              <feGaussianBlur stdDeviation="15" result="blur" />
+              <feComposite in="SourceGraphic" in2="blur" operator="over" />
+            </filter>
+          </defs>
+          <!-- Outer circular track (radar grid) -->
+          <circle cx="250" cy="250" r="180" fill="none" stroke="rgba(255, 255, 255, 0.08)" stroke-width="1.5"/>
+          <circle cx="250" cy="250" r="130" fill="none" stroke="rgba(255, 255, 255, 0.05)" stroke-width="1"/>
+          
+          <!-- Radial console graphics -->
+          <line x1="70" y1="250" x2="430" y2="250" stroke="rgba(255, 255, 255, 0.05)" stroke-width="1" />
+          <line x1="250" y1="70" x2="250" y2="430" stroke="rgba(255, 255, 255, 0.05)" stroke-width="1" />
+          
+          <!-- SDET Shield/Controller abstraction -->
+          <g transform="translate(0, 0)">
+            <!-- Stylized DualSense / QA Shield shape -->
+            <path d="M150 160 C150 160 250 120 350 160 C350 160 380 280 340 360 C300 440 250 440 250 440 C250 440 200 440 160 360 C120 280 150 160 150 160 Z" fill="url(#blueGrad)" opacity="0.85" stroke="var(--color-primary)" stroke-width="2"/>
+            
+            <!-- White overlay highlighting controller shape -->
+            <path d="M170 190 C220 170 280 170 330 190 C340 250 345 320 320 360 C290 410 250 410 250 410 C250 410 210 410 180 360 C155 320 160 250 170 190 Z" fill="none" stroke="white" stroke-width="2" opacity="0.1"/>
+            
+            <!-- Code Bracket Graphic in Center -->
+            <path d="M 220 220 L 200 240 L 220 260 M 280 220 L 300 240 L 280 260" fill="none" stroke="url(#neonGrad)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+            <line x1="260" y1="215" x2="240" y2="265" stroke="url(#neonGrad)" stroke-width="3" stroke-linecap="round" filter="url(#glow)"/>
+
+            <!-- Play Station Action Symbols around shield (D-Pad/Buttons representation) -->
+            <!-- Triangle (Top) -->
+            <polygon points="250,185 258,198 242,198" fill="none" stroke="white" stroke-width="2" stroke-linejoin="round"/>
+            <!-- Circle (Right) -->
+            <circle cx="315" cy="240" r="7" fill="none" stroke="white" stroke-width="2"/>
+            <!-- Cross (Bottom) -->
+            <path d="M 245 300 L 255 310 M 255 300 L 245 310" fill="none" stroke="#ff5f56" stroke-width="2.5" stroke-linecap="round"/>
+            <!-- Square (Left) -->
+            <rect x="180" y="233" width="13" height="13" fill="none" stroke="white" stroke-width="2" stroke-linejoin="round"/>
+          </g>
+
+          <!-- Floating QA Checkmarks/Indicators -->
+          <g filter="url(#glow)">
+            <!-- Checkmark Indicator 1 -->
+            <circle cx="110" cy="180" r="18" fill="var(--color-surface-dark-elevated)" stroke="url(#neonGrad)" stroke-width="2"/>
+            <path d="M 104 180 L 108 184 L 116 175" fill="none" stroke="url(#neonGrad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            
+            <!-- Checkmark Indicator 2 -->
+            <circle cx="390" cy="280" r="18" fill="var(--color-surface-dark-elevated)" stroke="url(#neonGrad)" stroke-width="2"/>
+            <path d="M 384 280 L 388 284 L 396 275" fill="none" stroke="url(#neonGrad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            
+            <!-- Bug warning indicator -->
+            <circle cx="380" cy="150" r="14" fill="var(--color-surface-dark-elevated)" stroke="var(--color-warning)" stroke-width="2"/>
+            <path d="M 380 144 L 380 150 M 380 154 L 380 155" fill="none" stroke="var(--color-warning)" stroke-width="2.5" stroke-linecap="round"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Quick Info (Canvas Light) -->
+  <section class="hero-band hero-band-light section-gap" id="about" style="border-top: 1px solid var(--color-hairline-light);">
+    <div class="container-width">
+      <div class="about-section">
+        <div class="about-details">
+          <span class="badge-info">Hardware Overview</span>
+          <h2 class="display-lg">About Me</h2>
+          <p class="body-md" style="color: var(--color-body-light);">
+            Hello! I'm <strong>Deepika Patil</strong>, an aspiring Software Development Engineer in Test (SDET) with a strong interest in ensuring software quality through manual and automation testing.
+          </p>
+          <p class="body-md" style="color: var(--color-body-light);">
+            I have practical experience in Java, SQL, Selenium WebDriver, TestNG, API Testing, and Manual Testing. Along with my technical background, my professional experience has strengthened my analytical thinking, communication, and problem-solving abilities.
+          </p>
+          <p class="body-md" style="color: var(--color-body-light);">
+            Currently, I am expanding my expertise through specialized SDET training while building hands-on testing projects to prepare for challenging roles in software quality assurance.
+          </p>
+        </div>
+        <div class="quick-info-panel">
+          <h3 class="heading-lg" style="margin-bottom: var(--spacing-sm);">System Specifications</h3>
+          <table class="info-table">
+            <tr>
+              <td class="label">Name</td>
+              <td class="value">Deepika Patil</td>
+            </tr>
+            <tr>
+              <td class="label">Role</td>
+              <td class="value">SDET / QA Engineer</td>
+            </tr>
+            <tr>
+              <td class="label">Email</td>
+              <td class="value"><a href="mailto:deepupatil9837@gmail.com">deepupatil9837@gmail.com</a></td>
+            </tr>
+            <tr>
+              <td class="label">Location</td>
+              <td class="value">Bengaluru, India</td>
+            </tr>
+            <tr>
+              <td class="label">Education</td>
+              <td class="value">B.Sc Computer Science</td>
+            </tr>
+            <tr>
+              <td class="label">Experience</td>
+              <td class="value">Healthcare + Software Testing</td>
+            </tr>
+            <tr>
+              <td class="label">Looking For</td>
+              <td class="value">QA / SDET Opportunities</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- My Journey Timeline (Gradient Dark Band) -->
+  <section class="on-timeline-gradient section-gap" id="journey">
+    <div class="container-width">
+      <span class="badge-info" style="background-color: var(--color-marathon-yellow); color: var(--color-canvas-dark); margin-bottom: var(--spacing-sm);">Career Timeline</span>
+      <h2 class="display-lg">My Journey</h2>
+      
+      <div class="timeline-container">
+        
+        <!-- 2024 -->
+        <div class="timeline-item active">
+          <div class="timeline-badge">2024</div>
+          <div class="timeline-content">
+            <h3>QSpiders</h3>
+            <h4>Software Development Engineer in Test (SDET) Training</h4>
+            <p class="body-sm" style="color: var(--color-body-dark);">
+              Undergoing comprehensive practical training in manual and automation software testing processes to master structural defect lifecycle workflows and frameworks.
+            </p>
+            <ul class="timeline-list skills-list">
+              <li><strong>Automation Testing:</strong> Selenium WebDriver, TestNG</li>
+              <li><strong>Manual Testing:</strong> Functional, Integration, System, Regression, Smoke testing</li>
+              <li><strong>Language & DB:</strong> Java programming, SQL (MySQL database validation queries)</li>
+              <li><strong>Tools & APIs:</strong> Postman for REST API validation, JIRA for test execution & bug tracking</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 2023 - 2024 -->
+        <div class="timeline-item">
+          <div class="timeline-badge">2023-24</div>
+          <div class="timeline-content">
+            <h3>Advant Edge Healthcare Solutions</h3>
+            <h4>AR Caller & Medical Coding Expert</h4>
+            <p class="body-sm" style="color: var(--color-body-dark);">
+              Managed claims processing and billing compliance diagnostics on proprietary clinical data systems, driving error resolutions and document auditing.
+            </p>
+            <ul class="timeline-list">
+              <li>Processed healthcare insurance claims and analyzed denial logs to correct billing errors.</li>
+              <li>Identified claim submission glitches, lowering denial ratios through structured analytical verification.</li>
+              <li>Developed cross-functional communication, analytical investigation, documentation, and systematic problem solving.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 2022 -->
+        <div class="timeline-item">
+          <div class="timeline-badge">2022</div>
+          <div class="timeline-content">
+            <h3>Sri Krishnadevaraya University</h3>
+            <h4>Bachelor of Science in Computer Science (B.Sc)</h4>
+            <p class="body-sm" style="color: var(--color-body-dark);">
+              Earned a standard degree in Computer Science, building deep logic skills in algorithm structures, data representation, databases, and structured software foundations.
+            </p>
+            <ul class="timeline-list">
+              <li>Graduated with a solid academic score of <strong>75%</strong>.</li>
+              <li>Learned database management systems, coding methodologies, and object-oriented paradigms.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Skills (Canvas Light) -->
+  <section class="hero-band hero-band-light section-gap" id="tech-skills" style="border-top: 1px solid var(--color-hairline-light);">
+    <div class="container-width">
+      <span class="badge-info" style="margin-bottom: var(--spacing-sm);">System Memory</span>
+      <h2 class="display-lg" style="margin-bottom: var(--spacing-md);">Technical Skills</h2>
+      <p class="body-md" style="color: var(--color-body-light); margin-bottom: var(--spacing-xl); max-width: 600px;">
+        Deepika's technical engine operates across multiple diagnostic layers. Below is the directory of testing capabilities and development stacks.
+      </p>
+
+      <div class="skills-directory-grid">
+        
+        <!-- Manual Testing -->
+        <div class="skill-category-card product-card">
+          <div class="skill-card-header">
+            <div class="skill-icon-container">
+              <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+                <rect x="8" y="2" width="8" height="4" rx="1" ry="1" />
+                <path d="m9 14 2 2 4-4" />
+              </svg>
+            </div>
+            <h3 class="heading-md">Manual Testing</h3>
+          </div>
+          <ul class="skill-items-list">
+            <li>Functional Testing</li>
+            <li>Regression Testing</li>
+            <li>Smoke Testing</li>
+            <li>Test Case Design</li>
+            <li>Bug Reporting</li>
+            <li>Test Execution</li>
+          </ul>
+        </div>
+
+        <!-- Automation Testing -->
+        <div class="skill-category-card product-card">
+          <div class="skill-card-header">
+            <div class="skill-icon-container">
+              <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <polygon points="10 8 16 12 10 16 10 8" />
+              </svg>
+            </div>
+            <h3 class="heading-md">Automation Testing</h3>
+          </div>
+          <ul class="skill-items-list">
+            <li>Selenium WebDriver</li>
+            <li>TestNG</li>
+          </ul>
+        </div>
+
+        <!-- Programming -->
+        <div class="skill-category-card product-card">
+          <div class="skill-card-header">
+            <div class="skill-icon-container">
+              <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 8h1a4 4 0 0 1 0 8h-1" />
+                <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z" />
+                <line x1="6" y1="2" x2="6" y2="4" />
+                <line x1="10" y1="2" x2="10" y2="4" />
+                <line x1="14" y1="2" x2="14" y2="4" />
+              </svg>
+            </div>
+            <h3 class="heading-md">Programming</h3>
+          </div>
+          <ul class="skill-items-list">
+            <li>Java</li>
+          </ul>
+        </div>
+
+        <!-- Database -->
+        <div class="skill-category-card product-card">
+          <div class="skill-card-header">
+            <div class="skill-icon-container">
+              <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="9" ry="3" />
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3" />
+              </svg>
+            </div>
+            <h3 class="heading-md">Database</h3>
+          </div>
+          <ul class="skill-items-list">
+            <li>SQL</li>
+            <li>MySQL</li>
+          </ul>
+        </div>
+
+        <!-- API Testing -->
+        <div class="skill-category-card product-card">
+          <div class="skill-card-header">
+            <div class="skill-icon-container">
+              <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="8" rx="2" ry="2" />
+                <rect x="2" y="14" width="20" height="8" rx="2" ry="2" />
+                <line x1="6" y1="6" x2="6" y2="6.01" />
+                <line x1="6" y1="18" x2="6" y2="18.01" />
+              </svg>
+            </div>
+            <h3 class="heading-md">API Testing</h3>
+          </div>
+          <ul class="skill-items-list">
+            <li>Postman</li>
+          </ul>
+        </div>
+
+        <!-- Web Technologies -->
+        <div class="skill-category-card product-card">
+          <div class="skill-card-header">
+            <div class="skill-icon-container">
+              <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6" />
+                <polyline points="8 6 2 12 8 18" />
+              </svg>
+            </div>
+            <h3 class="heading-md">Web Technologies</h3>
+          </div>
+          <ul class="skill-items-list">
+            <li>HTML</li>
+            <li>CSS</li>
+          </ul>
+        </div>
+
+        <!-- Tools -->
+        <div class="skill-category-card product-card">
+          <div class="skill-card-header">
+            <div class="skill-icon-container">
+              <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+              </svg>
+            </div>
+            <h3 class="heading-md">Tools</h3>
+          </div>
+          <ul class="skill-items-list">
+            <li>JIRA</li>
+            <li>Selenium</li>
+            <li>TestNG</li>
+            <li>Postman</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Trophy Room / Technical Achievements (Canvas Light) -->
+  <section class="hero-band hero-band-light section-gap" id="skills" style="border-top: 1px solid var(--color-hairline-light);">
+    <div class="container-width" style="width: 100%;">
+      <span class="badge-info" style="margin-bottom: var(--spacing-sm);">Trophy Room</span>
+      <h2 class="display-lg">Technical Achievements</h2>
+      <p class="body-md" style="color: var(--color-body-light); margin-bottom: var(--spacing-xl); max-width: 600px;">
+        Every technical expertise is an achievement earned in software quality. Filter skills below to inspect proficiency tiers, structured like premium console achievement ranks.
+      </p>
+
+      <!-- Trophy Filters -->
+      <div class="trophy-category-container">
+        <button class="trophy-tab active" data-filter="all">All Achievements</button>
+        <button class="trophy-tab" data-filter="automation">Automation & Java</button>
+        <button class="trophy-tab" data-filter="manual">Manual QA & STLC</button>
+        <button class="trophy-tab" data-filter="db-api">DB, API & Tools</button>
+      </div>
+
+      <!-- Trophy Cards Grid -->
+      <div class="trophy-grid" id="trophyGrid">
+        
+        <!-- Trophy 1 (Platinum) -->
+        <div class="trophy-card" data-category="automation">
+          <div class="trophy-icon-wrapper trophy-platinum">
+            <svg viewBox="0 0 32 32" width="36" height="36" fill="currentColor">
+              <path d="M26 6h-2v3c0 3.31-2.69 6-6 6h-4c-3.31 0-6-2.69-6-6V6H6c-2.21 0-4 1.79-4 4v2c0 2.59 1.67 4.78 4 5.62V20c0 2.21 1.79 4 4 4h4v3h-4v2h12v-2h-4v-3h4c2.21 0 4-1.79 4-4v-2.38c2.33-.84 4-3.03 4-5.62v-2c0-2.21-1.79-4-4-4zm-20 6v-2h2v3.7c-1.18-.46-2-1.59-2-2.7zm20 0c0 1.11-.82 2.24-2 2.7V10h2v2z"/>
+            </svg>
+          </div>
+          <div class="trophy-details">
+            <span class="trophy-title">Java Programming</span>
+            <span class="trophy-desc">OOPS concepts, Collections Framework, Exception Handling</span>
+            <span class="trophy-type trophy-platinum">Platinum Trophy</span>
+          </div>
+        </div>
+
+        <!-- Trophy 2 (Gold) -->
+        <div class="trophy-card" data-category="automation">
+          <div class="trophy-icon-wrapper trophy-gold">
+            <svg viewBox="0 0 32 32" width="36" height="36" fill="currentColor">
+              <path d="M26 6h-2v3c0 3.31-2.69 6-6 6h-4c-3.31 0-6-2.69-6-6V6H6c-2.21 0-4 1.79-4 4v2c0 2.59 1.67 4.78 4 5.62V20c0 2.21 1.79 4 4 4h4v3h-4v2h12v-2h-4v-3h4c2.21 0 4-1.79 4-4v-2.38c2.33-.84 4-3.03 4-5.62v-2c0-2.21-1.79-4-4-4zm-20 6v-2h2v3.7c-1.18-.46-2-1.59-2-2.7zm20 0c0 1.11-.82 2.24-2 2.7V10h2v2z"/>
+            </svg>
+          </div>
+          <div class="trophy-details">
+            <span class="trophy-title">Selenium WebDriver</span>
+            <span class="trophy-desc">Dynamic locators, synchronizations, framework creation</span>
+            <span class="trophy-type trophy-gold">Gold Trophy</span>
+          </div>
+        </div>
+
+        <!-- Trophy 3 (Gold) -->
+        <div class="trophy-card" data-category="automation">
+          <div class="trophy-icon-wrapper trophy-gold">
+            <svg viewBox="0 0 32 32" width="36" height="36" fill="currentColor">
+              <path d="M26 6h-2v3c0 3.31-2.69 6-6 6h-4c-3.31 0-6-2.69-6-6V6H6c-2.21 0-4 1.79-4 4v2c0 2.59 1.67 4.78 4 5.62V20c0 2.21 1.79 4 4 4h4v3h-4v2h12v-2h-4v-3h4c2.21 0 4-1.79 4-4v-2.38c2.33-.84 4-3.03 4-5.62v-2c0-2.21-1.79-4-4-4zm-20 6v-2h2v3.7c-1.18-.46-2-1.59-2-2.7zm20 0c0 1.11-.82 2.24-2 2.7V10h2v2z"/>
+            </svg>
+          </div>
+          <div class="trophy-details">
+            <span class="trophy-title">TestNG Framework</span>
+            <span class="trophy-desc">Annotations, XML configuration, assertions, parallel runs</span>
+            <span class="trophy-type trophy-gold">Gold Trophy</span>
+          </div>
+        </div>
+
+        <!-- Trophy 4 (Platinum) -->
+        <div class="trophy-card" data-category="manual">
+          <div class="trophy-icon-wrapper trophy-platinum">
+            <svg viewBox="0 0 32 32" width="36" height="36" fill="currentColor">
+              <path d="M26 6h-2v3c0 3.31-2.69 6-6 6h-4c-3.31 0-6-2.69-6-6V6H6c-2.21 0-4 1.79-4 4v2c0 2.59 1.67 4.78 4 5.62V20c0 2.21 1.79 4 4 4h4v3h-4v2h12v-2h-4v-3h4c2.21 0 4-1.79 4-4v-2.38c2.33-.84 4-3.03 4-5.62v-2c0-2.21-1.79-4-4-4zm-20 6v-2h2v3.7c-1.18-.46-2-1.59-2-2.7zm20 0c0 1.11-.82 2.24-2 2.7V10h2v2z"/>
+            </svg>
+          </div>
+          <div class="trophy-details">
+            <span class="trophy-title">Manual Testing</span>
+            <span class="trophy-desc">SDLC, STLC, test case design, requirement tracing</span>
+            <span class="trophy-type trophy-platinum">Platinum Trophy</span>
+          </div>
+        </div>
+
+        <!-- Trophy 5 (Silver) -->
+        <div class="trophy-card" data-category="manual">
+          <div class="trophy-icon-wrapper trophy-silver">
+            <svg viewBox="0 0 32 32" width="36" height="36" fill="currentColor">
+              <path d="M26 6h-2v3c0 3.31-2.69 6-6 6h-4c-3.31 0-6-2.69-6-6V6H6c-2.21 0-4 1.79-4 4v2c0 2.59 1.67 4.78 4 5.62V20c0 2.21 1.79 4 4 4h4v3h-4v2h12v-2h-4v-3h4c2.21 0 4-1.79 4-4v-2.38c2.33-.84 4-3.03 4-5.62v-2c0-2.21-1.79-4-4-4zm-20 6v-2h2v3.7c-1.18-.46-2-1.59-2-2.7zm20 0c0 1.11-.82 2.24-2 2.7V10h2v2z"/>
+            </svg>
+          </div>
+          <div class="trophy-details">
+            <span class="trophy-title">Regression & Smoke Testing</span>
+            <span class="trophy-desc">Build validation suites, continuous regression reviews</span>
+            <span class="trophy-type trophy-silver">Silver Trophy</span>
+          </div>
+        </div>
+
+        <!-- Trophy 6 (Silver) -->
+        <div class="trophy-card" data-category="manual">
+          <div class="trophy-icon-wrapper trophy-silver">
+            <svg viewBox="0 0 32 32" width="36" height="36" fill="currentColor">
+              <path d="M26 6h-2v3c0 3.31-2.69 6-6 6h-4c-3.31 0-6-2.69-6-6V6H6c-2.21 0-4 1.79-4 4v2c0 2.59 1.67 4.78 4 5.62V20c0 2.21 1.79 4 4 4h4v3h-4v2h12v-2h-4v-3h4c2.21 0 4-1.79 4-4v-2.38c2.33-.84 4-3.03 4-5.62v-2c0-2.21-1.79-4-4-4zm-20 6v-2h2v3.7c-1.18-.46-2-1.59-2-2.7zm20 0c0 1.11-.82 2.24-2 2.7V10h2v2z"/>
+            </svg>
+          </div>
+          <div class="trophy-details">
+            <span class="trophy-title">Bug Reporting & JIRA</span>
+            <span class="trophy-desc">Detailed defect templates, JIRA lifecycle workflows</span>
+            <span class="trophy-type trophy-silver">Silver Trophy</span>
+          </div>
+        </div>
+
+        <!-- Trophy 7 (Gold) -->
+        <div class="trophy-card" data-category="db-api">
+          <div class="trophy-icon-wrapper trophy-gold">
+            <svg viewBox="0 0 32 32" width="36" height="36" fill="currentColor">
+              <path d="M26 6h-2v3c0 3.31-2.69 6-6 6h-4c-3.31 0-6-2.69-6-6V6H6c-2.21 0-4 1.79-4 4v2c0 2.59 1.67 4.78 4 5.62V20c0 2.21 1.79 4 4 4h4v3h-4v2h12v-2h-4v-3h4c2.21 0 4-1.79 4-4v-2.38c2.33-.84 4-3.03 4-5.62v-2c0-2.21-1.79-4-4-4zm-20 6v-2h2v3.7c-1.18-.46-2-1.59-2-2.7zm20 0c0 1.11-.82 2.24-2 2.7V10h2v2z"/>
+            </svg>
+          </div>
+          <div class="trophy-details">
+            <span class="trophy-title">SQL (MySQL)</span>
+            <span class="trophy-desc">Writing joins, aggregations, DDL/DML, data integrity checks</span>
+            <span class="trophy-type trophy-gold">Gold Trophy</span>
+          </div>
+        </div>
+
+        <!-- Trophy 8 (Silver) -->
+        <div class="trophy-card" data-category="db-api">
+          <div class="trophy-icon-wrapper trophy-silver">
+            <svg viewBox="0 0 32 32" width="36" height="36" fill="currentColor">
+              <path d="M26 6h-2v3c0 3.31-2.69 6-6 6h-4c-3.31 0-6-2.69-6-6V6H6c-2.21 0-4 1.79-4 4v2c0 2.59 1.67 4.78 4 5.62V20c0 2.21 1.79 4 4 4h4v3h-4v2h12v-2h-4v-3h4c2.21 0 4-1.79 4-4v-2.38c2.33-.84 4-3.03 4-5.62v-2c0-2.21-1.79-4-4-4zm-20 6v-2h2v3.7c-1.18-.46-2-1.59-2-2.7zm20 0c0 1.11-.82 2.24-2 2.7V10h2v2z"/>
+            </svg>
+          </div>
+          <div class="trophy-details">
+            <span class="trophy-title">API Testing (Postman)</span>
+            <span class="trophy-desc">Verifying status codes, JSON payloads, HTTP methods</span>
+            <span class="trophy-type trophy-silver">Silver Trophy</span>
+          </div>
+        </div>
+
+        <!-- Trophy 9 (Bronze) -->
+        <div class="trophy-card" data-category="db-api">
+          <div class="trophy-icon-wrapper trophy-bronze">
+            <svg viewBox="0 0 32 32" width="36" height="36" fill="currentColor">
+              <path d="M26 6h-2v3c0 3.31-2.69 6-6 6h-4c-3.31 0-6-2.69-6-6V6H6c-2.21 0-4 1.79-4 4v2c0 2.59 1.67 4.78 4 5.62V20c0 2.21 1.79 4 4 4h4v3h-4v2h12v-2h-4v-3h4c2.21 0 4-1.79 4-4v-2.38c2.33-.84 4-3.03 4-5.62v-2c0-2.21-1.79-4-4-4zm-20 6v-2h2v3.7c-1.18-.46-2-1.59-2-2.7zm20 0c0 1.11-.82 2.24-2 2.7V10h2v2z"/>
+            </svg>
+          </div>
+          <div class="trophy-details">
+            <span class="trophy-title">Web Tech (HTML/CSS)</span>
+            <span class="trophy-desc">DOM structure analysis, element CSS matching paths</span>
+            <span class="trophy-type trophy-bronze">Bronze Trophy</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Strengths (Premium Banner Style) -->
+  <section class="ps-plus-banner-section section-gap">
+    <div class="container-width">
+      <div class="ps-plus-banner">
+        <div class="ps-plus-content">
+          <div class="ps-plus-badge">
+            <!-- Star/Badge Stylized icon -->
+            <svg viewBox="0 0 24 24" fill="#ffce21" width="18" height="18" style="display: block;">
+              <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+            </svg>
+            <span>Core Capabilities</span>
+          </div>
+          <h2 class="display-md" style="color: var(--color-on-dark);">Core SDET Capabilities</h2>
+          <p class="body-md" style="color: var(--color-body-dark); max-width: 500px;">
+            A curated set of strategic skills bringing optimization, diligence, and precision engineering to your product QA cycles.
+          </p>
+        </div>
+        <div class="ps-plus-grid">
+          <div class="strength-tag">🛡️ Quality Focus</div>
+          <div class="strength-tag">🔍 Attention to Detail</div>
+          <div class="strength-tag">🧠 Problem Solving</div>
+          <div class="strength-tag">💡 Critical Thinking</div>
+          <div class="strength-tag">⚡ Fast Learner</div>
+          <div class="strength-tag">👥 Team Collaboration</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects (Canvas Dark) -->
+  <section class="hero-band hero-band-dark section-gap" id="projects" style="border-top: 1px solid var(--color-hairline-dark);">
+    <div class="container-width">
+      <span class="badge-info" style="background-color: var(--color-marathon-yellow); color: var(--color-canvas-dark); margin-bottom: var(--spacing-sm);">Launch Title</span>
+      <h2 class="display-lg" style="margin-bottom: var(--spacing-xl);">Featured Projects</h2>
+      
+      <div class="projects-container">
+        <!-- Project Description Card -->
+        <div class="project-specs">
+          <span class="badge-info">Automation & Manual</span>
+          <h3 class="display-md">E-Commerce Website Testing</h3>
+          <p class="body-md" style="color: var(--color-body-dark);">
+            Executed comprehensive manual and automated end-to-end testing cycles for a full-scale e-commerce web application, validating high-risk purchase funnels.
+          </p>
+          <div style="display: flex; flex-direction: column; gap: var(--spacing-xs);">
+            <h4 class="heading-md" style="color: var(--color-marathon-yellow);">Responsibilities:</h4>
+            <ul class="timeline-list" style="margin: 0;">
+              <li style="color: var(--color-body-dark); font-size: 15px;">Automated key UI tests using Selenium WebDriver (Java).</li>
+              <li style="color: var(--color-body-dark); font-size: 15px;">Conducted smoke, functional, system, and regression test sweeps.</li>
+              <li style="color: var(--color-body-dark); font-size: 15px;">Tested checkout endpoints and search parameters in Postman.</li>
+              <li style="color: var(--color-body-dark); font-size: 15px;">Wrote defect reports, mapping errors in JIRA databases.</li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="heading-md" style="color: var(--color-on-dark); margin-bottom: 6px;">Stack:</h4>
+            <div class="project-tech-tags">
+              <span class="project-tech-tag">Selenium</span>
+              <span class="project-tech-tag">Java</span>
+              <span class="project-tech-tag">TestNG</span>
+              <span class="project-tech-tag">Postman API</span>
+              <span class="project-tech-tag">JIRA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Hire Me & Contact Form (Canvas Light) -->
+  <section class="hero-band hero-band-light section-gap" id="contact" style="border-top: 1px solid var(--color-hairline-light);">
+    <div class="container-width">
+      <span class="badge-info" style="margin-bottom: var(--spacing-sm);">Service Center</span>
+      <h2 class="display-lg" style="margin-bottom: var(--spacing-xl);">Connect with Deepika</h2>
+      
+      <div class="contact-grid">
+        <!-- Quick contact channels -->
+        <div class="contact-card-info">
+          <div>
+            <h3 class="heading-lg" style="margin-bottom: 8px;">Why Hire Deepika?</h3>
+            <p class="body-sm" style="color: var(--color-body-light);">
+              A reliable engineer combining solid QA training, coding foundations, analytical claim processing background, and a dedication to software perfection.
+            </p>
+          </div>
+          
+          <div class="contact-channels">
+            
+            <a href="mailto:deepupatil9837@gmail.com" class="contact-channel-item" style="color: inherit; text-decoration: none;">
+              <span class="contact-channel-icon">📧</span>
+              <div class="contact-channel-details">
+                <span class="contact-channel-title">Email</span>
+                <span class="contact-channel-value">deepupatil9837@gmail.com</span>
+              </div>
+            </a>
+
+            <div class="contact-channel-item">
+              <span class="contact-channel-icon">📍</span>
+              <div class="contact-channel-details">
+                <span class="contact-channel-title">Location</span>
+                <span class="contact-channel-value">Bengaluru, India</span>
+              </div>
+            </div>
+
+            <a href="https://www.linkedin.com/in/deepika-patil-8b19a7253" target="_blank" rel="noopener noreferrer" class="contact-channel-item" style="color: inherit; text-decoration: none;">
+              <span class="contact-channel-icon" style="display: flex; align-items: center; justify-content: center;">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" style="color: var(--color-primary); display: block;">
+                  <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                </svg>
+              </span>
+              <div class="contact-channel-details">
+                <span class="contact-channel-title">LinkedIn</span>
+                <span class="contact-channel-value">Connect on LinkedIn</span>
+              </div>
+            </a>
+
+          </div>
+        </div>
+
+        <!-- Form complying with PS input guidelines -->
+        <form class="contact-card-info" style="background-color: var(--color-canvas-light);" id="contactForm">
+          <h3 class="heading-lg">Send a Message</h3>
+          
+          <div class="form-group">
+            <label class="form-label" for="formName">Your Name</label>
+            <input type="text" class="text-input" id="formName" placeholder="Enter your full name" required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="formEmail">Email Address</label>
+            <input type="email" class="text-input" id="formEmail" placeholder="name@company.com" required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="formMessage">Message</label>
+            <textarea class="text-input" id="formMessage" placeholder="Describe opportunities, projects, or feedback..." required></textarea>
+          </div>
+
+          <button type="submit" id="contactSubmitBtn" class="btn btn-primary" style="margin-top: 10px;">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section (Brand Blue full-bleed) -->
+  <footer class="footer-section">
+    <div class="container-width">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-wordmark">Deepika Patil</div>
+          <p class="caption-md" style="opacity: 0.8; max-width: 350px; line-height: 1.6;">
+            Thank you for visiting my portfolio. I am always eager to learn, grow, and contribute to building high-quality software solutions.
+          </p>
+        </div>
+        <div>
+          <h4 class="footer-column-title">Products (Pages)</h4>
+          <ul class="footer-links">
+            <li><a href="#about">Overview</a></li>
+            <li><a href="#journey">Journey</a></li>
+            <li><a href="#skills">Trophy Room</a></li>
+            <li><a href="#projects">E-Commerce</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-column-title">Support (Direct)</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:deepupatil9837@gmail.com">Email Deepika</a></li>
+            <li><a href="#contact">Contact Form</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-column-title">Social (Links)</h4>
+          <ul class="footer-links">
+            <!-- Professional LinkedIn link -->
+            <li>
+              <a href="https://www.linkedin.com/in/deepika-patil-8b19a7253" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; gap: 6px;">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" style="color: #ffffff;">
+                  <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                </svg>
+                LinkedIn
+              </a>
+            </li>
+            <li><a href="#" id="footerResumeBtn">Download Resume</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Deepika Patil. All Rights Reserved.</span>
+        <div class="footer-legal-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie settings</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js?v=1.0.2"></script>
+</body>
+</html>
